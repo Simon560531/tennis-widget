@@ -38,8 +38,8 @@
    "unknown": "Termin unbekannt",
    "events": [
     {
-     "d": "2026-12-28",
-     "time": false,
+     "d": "2026-12-28T17:30:00+01:00",
+     "time": true,
      "ev": "Six Kings Slam, Riad",
      "info": "Show · HF vs Sieger Zverev/Fritz"
     },
