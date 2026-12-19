@@ -1,19 +1,167 @@
 {
-  "stand": "2026-12-19",
-  "players": [
-    {"name": "Zverev", "flag": "🇩🇪", "unknown": "Termin unbekannt", "events": [
-      {"d": "2026-12-27T17:30:00+01:00", "time": true, "ev": "Six Kings Slam, Riad", "info": "Show · VF vs Fritz"},
-      {"d": "2027-01-04", "time": false, "ev": "Brisbane International", "info": "ATP 250 · Turnierstart"},
-      {"d": "2027-01-12", "time": false, "ev": "AO Opening Week", "info": "Show vs Shelton"},
-      {"d": "2027-01-17", "time": false, "ev": "Australian Open", "info": "Grand Slam · Start"}
-    ]},
-    {"name": "Alcaraz", "flag": "🇪🇸", "unknown": "Termin unbekannt", "events": [
-      {"d": "2026-12-28", "time": false, "ev": "Six Kings Slam, Riad", "info": "Show · HF vs Sieger Zverev/Fritz"},
-      {"d": "2027-01-12", "time": false, "ev": "AO Opening Week", "info": "Show vs Ruud"},
-      {"d": "2027-01-13", "time": false, "ev": "AO 1 Point Slam", "info": "Show-Event"},
-      {"d": "2027-01-14", "time": false, "ev": "AO Opening Week", "info": "Show vs De Minaur"},
-      {"d": "2027-01-17", "time": false, "ev": "Australian Open", "info": "Grand Slam · Start"}
-    ]},
-    {"name": "Sinner", "flag": "🇮🇹", "unknown": "Termin unbekannt – Comeback nach Knie-OP offen (evtl. März/April)", "events": []}
-  ]
+ "stand": "2026-12-19",
+ "players": [
+  {
+   "name": "Zverev",
+   "flag": "🇩🇪",
+   "unknown": "Termin unbekannt",
+   "events": [
+    {
+     "d": "2026-12-27T17:30:00+01:00",
+     "time": true,
+     "ev": "Six Kings Slam, Riad",
+     "info": "Show · VF vs Fritz"
+    },
+    {
+     "d": "2027-01-04",
+     "time": false,
+     "ev": "Brisbane International",
+     "info": "ATP 250 · Turnierstart"
+    },
+    {
+     "d": "2027-01-12",
+     "time": false,
+     "ev": "AO Opening Week",
+     "info": "Show vs Shelton"
+    },
+    {
+     "d": "2027-01-17",
+     "time": false,
+     "ev": "Australian Open",
+     "info": "Grand Slam · Start"
+    }
+   ]
+  },
+  {
+   "name": "Alcaraz",
+   "flag": "🇪🇸",
+   "unknown": "Termin unbekannt",
+   "events": [
+    {
+     "d": "2026-12-28",
+     "time": false,
+     "ev": "Six Kings Slam, Riad",
+     "info": "Show · HF vs Sieger Zverev/Fritz"
+    },
+    {
+     "d": "2027-01-12",
+     "time": false,
+     "ev": "AO Opening Week",
+     "info": "Show vs Ruud"
+    },
+    {
+     "d": "2027-01-13",
+     "time": false,
+     "ev": "AO 1 Point Slam",
+     "info": "Show-Event"
+    },
+    {
+     "d": "2027-01-14",
+     "time": false,
+     "ev": "AO Opening Week",
+     "info": "Show vs De Minaur"
+    },
+    {
+     "d": "2027-01-17",
+     "time": false,
+     "ev": "Australian Open",
+     "info": "Grand Slam · Start"
+    }
+   ]
+  },
+  {
+   "name": "Sinner",
+   "flag": "🇮🇹",
+   "unknown": "Termin unbekannt – Comeback nach Knie-OP offen (evtl. März/April)",
+   "events": []
+  },
+  {
+   "name": "Djokovic",
+   "flag": "🇷🇸",
+   "unknown": "Termin unbekannt",
+   "events": [
+    {
+     "d": "2026-12-28",
+     "time": false,
+     "ev": "Six Kings Slam, Riad",
+     "info": "Show · HF vs Sieger VF 2"
+    },
+    {
+     "d": "2027-01-11",
+     "time": false,
+     "ev": "Adelaide International",
+     "info": "ATP 250 · Turnierstart"
+    },
+    {
+     "d": "2027-01-17",
+     "time": false,
+     "ev": "Australian Open",
+     "info": "Grand Slam · Start"
+    }
+   ]
+  }
+ ],
+ "ranking_stand": "2026-11-23",
+ "ranking": [
+  {
+   "rank": 1,
+   "name": "Alexander Zverev",
+   "country": "GER",
+   "points": 10350
+  },
+  {
+   "rank": 2,
+   "name": "Jannik Sinner",
+   "country": "ITA",
+   "points": 7950
+  },
+  {
+   "rank": 3,
+   "name": "Carlos Alcaraz",
+   "country": "ESP",
+   "points": 7600
+  },
+  {
+   "rank": 4,
+   "name": "Ben Shelton",
+   "country": "USA",
+   "points": null
+  },
+  {
+   "rank": 5,
+   "name": "Daniil Medvedev",
+   "country": "RUS",
+   "points": null
+  },
+  {
+   "rank": 6,
+   "name": "Flavio Cobolli",
+   "country": "ITA",
+   "points": null
+  },
+  {
+   "rank": 7,
+   "name": "Arthur Fils",
+   "country": "FRA",
+   "points": null
+  },
+  {
+   "rank": 8,
+   "name": "Frances Tiafoe",
+   "country": "USA",
+   "points": null
+  },
+  {
+   "rank": 9,
+   "name": "Taylor Fritz",
+   "country": "USA",
+   "points": null
+  },
+  {
+   "rank": 10,
+   "name": "Rafael Jodar",
+   "country": "ESP",
+   "points": null
+  }
+ ]
 }
