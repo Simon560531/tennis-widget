@@ -1,0 +1,19 @@
+{
+  "stand": "2026-12-19",
+  "players": [
+    {"name": "Zverev", "flag": "🇩🇪", "unknown": "Termin unbekannt", "events": [
+      {"d": "2026-12-27T17:30:00+01:00", "time": true, "ev": "Six Kings Slam, Riad", "info": "Show · VF vs Fritz"},
+      {"d": "2027-01-04", "time": false, "ev": "Brisbane International", "info": "ATP 250 · Turnierstart"},
+      {"d": "2027-01-12", "time": false, "ev": "AO Opening Week", "info": "Show vs Shelton"},
+      {"d": "2027-01-17", "time": false, "ev": "Australian Open", "info": "Grand Slam · Start"}
+    ]},
+    {"name": "Alcaraz", "flag": "🇪🇸", "unknown": "Termin unbekannt", "events": [
+      {"d": "2026-12-28", "time": false, "ev": "Six Kings Slam, Riad", "info": "Show · HF vs Sieger Zverev/Fritz"},
+      {"d": "2027-01-12", "time": false, "ev": "AO Opening Week", "info": "Show vs Ruud"},
+      {"d": "2027-01-13", "time": false, "ev": "AO 1 Point Slam", "info": "Show-Event"},
+      {"d": "2027-01-14", "time": false, "ev": "AO Opening Week", "info": "Show vs De Minaur"},
+      {"d": "2027-01-17", "time": false, "ev": "Australian Open", "info": "Grand Slam · Start"}
+    ]},
+    {"name": "Sinner", "flag": "🇮🇹", "unknown": "Termin unbekannt – Comeback nach Knie-OP offen (evtl. März/April)", "events": []}
+  ]
+}
