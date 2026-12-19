@@ -101,7 +101,7 @@
    ]
   }
  ],
- "ranking_stand": "2026-11-23",
+ "ranking_stand": "2026-12-10",
  "ranking": [
   {
    "rank": 1,
@@ -125,43 +125,43 @@
    "rank": 4,
    "name": "Ben Shelton",
    "country": "USA",
-   "points": null
+   "points": 5570
   },
   {
    "rank": 5,
    "name": "Daniil Medvedev",
    "country": "RUS",
-   "points": null
+   "points": 4220
   },
   {
    "rank": 6,
-   "name": "Flavio Cobolli",
-   "country": "ITA",
-   "points": null
+   "name": "Arthur Fils",
+   "country": "FRA",
+   "points": 3825
   },
   {
    "rank": 7,
-   "name": "Arthur Fils",
-   "country": "FRA",
-   "points": null
+   "name": "Flavio Cobolli",
+   "country": "ITA",
+   "points": 3680
   },
   {
    "rank": 8,
    "name": "Frances Tiafoe",
    "country": "USA",
-   "points": null
+   "points": 3590
   },
   {
    "rank": 9,
    "name": "Taylor Fritz",
    "country": "USA",
-   "points": null
+   "points": 3300
   },
   {
    "rank": 10,
    "name": "Rafael Jodar",
    "country": "ESP",
-   "points": null
+   "points": 3234
   }
  ]
 }
