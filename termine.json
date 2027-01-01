@@ -1,17 +1,11 @@
 {
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "players": [
   {
    "name": "Zverev",
    "flag": "🇩🇪",
    "unknown": "Termin unbekannt",
    "events": [
-    {
-     "d": "2026-12-30T17:30:00+01:00",
-     "time": true,
-     "ev": "Six Kings Slam, Riad",
-     "info": "Show · Spiel um Platz 3 vs Alcaraz"
-    },
     {
      "d": "2027-01-04",
      "time": false,
@@ -37,12 +31,6 @@
    "flag": "🇪🇸",
    "unknown": "Termin unbekannt",
    "events": [
-    {
-     "d": "2026-12-30T17:30:00+01:00",
-     "time": true,
-     "ev": "Six Kings Slam, Riad",
-     "info": "Show · Spiel um Platz 3 vs Zverev"
-    },
     {
      "d": "2027-01-12",
      "time": false,
@@ -80,12 +68,6 @@
    "flag": "🇷🇸",
    "unknown": "Termin unbekannt",
    "events": [
-    {
-     "d": "2026-12-30T19:30:00+01:00",
-     "time": true,
-     "ev": "Six Kings Slam, Riad",
-     "info": "Show · Finale vs Musetti · n. v. 19:30"
-    },
     {
      "d": "2027-01-11",
      "time": false,
