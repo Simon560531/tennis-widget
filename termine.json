@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "players": [
   {
    "name": "Zverev",
@@ -10,7 +10,7 @@
      "d": "2027-01-04",
      "time": false,
      "ev": "Brisbane International",
-     "info": "ATP 250 · Turnierstart"
+     "info": "ATP 250 · R1 vs Vallejo"
     },
     {
      "d": "2027-01-12",
@@ -83,7 +83,7 @@
    ]
   }
  ],
- "ranking_stand": "2026-12-17",
+ "ranking_stand": "2026-12-28",
  "ranking": [
   {
    "rank": 1,
